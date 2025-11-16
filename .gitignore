@@ -1,0 +1,46 @@
+# -----------------------------------------
+# Python cache
+# -----------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------------------
+# Virtual environment
+# -----------------------------------------
+.venv/
+venv/
+env/
+
+# -----------------------------------------
+# Environment variables (do NOT upload)
+# -----------------------------------------
+.env
+
+# -----------------------------------------
+# VSCode settings
+# -----------------------------------------
+.vscode/
+
+# -----------------------------------------
+# macOS system file
+# -----------------------------------------
+.DS_Store
+
+# -----------------------------------------
+# PostgreSQL dump files
+# -----------------------------------------
+*.dump
+
+# -----------------------------------------
+# Do NOT ignore the database folder itself
+# Only ignore unwanted files inside it
+# -----------------------------------------
+database/*.dump
+database/*.backup
+
+# Keep these SQL files
+!database/schema.sql
+!database/testdata.sql
+!database/queries.sql
